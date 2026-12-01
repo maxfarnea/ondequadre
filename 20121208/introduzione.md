@@ -17,11 +17,11 @@ Gli ambiti in cui mi muovo sono: composizione di musica elettronica, performance
 
 Negli anni 70 ho visto la nascita dei videogiochi, poi negli anni 80 e 90 sono arrivati gli home computer e la demoscene.
 
-Sintetizzatori e vocoder mi hanno fatto appassionare della musica, ho studiato pianoforte per poterli suonare.
+Sintetizzatori e vocoder mi hanno fatto appassionare alla musica, ho studiato pianoforte per poterli suonare.
 
 Ho iniziato a programmare il VIC-20 a 13 anni, poi sono passato all'MSX e all'Amiga, e quando ha iniziato a diffondersi Internet programmare è diventato il mio lavoro.
 
-Sono sempre con il saldatore in mano pronto a costruire circuiti e invalidare garanzie.
+Sono un maker, sempre con il saldatore in mano pronto a costruire circuiti e invalidare garanzie.
 
 #### LA MIA MUSICA
 
