@@ -2,7 +2,7 @@
 title: INTRODUZIONE
 tags: [aboutme]
 category: maxfarnea
-date: 2012-12-08
+date: 2010-12-08
 status: final
 author: Max Farnea
 cover: ../imgs/maxfarnea.jpg
