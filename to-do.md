@@ -1,23 +1,12 @@
 ### POST FATTI
 
 
-#### 20130116 cracklebox
-
-integrare con info online
-
-https://en.wikipedia.org/wiki/Kraakdoos
-
-fare video nuovo con SDU?
-
-
 #### 20130125 carillon autogenerativo
 
-Rifare video o registrazioni audio
+Rifare video e registrazioni audio, linkare repo github
 
 
 #### 20130309 Atari Punk Console
-
-integrare con info online
 
 Rifare video, magari con plastic hearth
 
@@ -60,6 +49,13 @@ Cercare di fare altri video
 
 fare video. L'analisi del codice dice di verificare
 
+#### MIDIBOX
+
+fare video
+
+#### SPEAK AND SPELL
+
+fare traccia audio
 
 ### POST DA FARE
 
@@ -73,11 +69,11 @@ Cercare data pubblicazione e far analizzare le tracce per tag generi
 
 Cercare data pubblicazione e far analizzare le tracce per tag generi
 
-#### Retrofit Grillo Parlante
-
 #### Bit Pattern
 
-#### Canvas Sketch
+#### Canvas Sketch (Bruno Imbrizi)
+
+#### The Coding Train
 
 #### C64 Double SID
 
@@ -87,6 +83,6 @@ Cercare data pubblicazione e far analizzare le tracce per tag generi
 
 #### Theremin
 
-#### Mandelbulb
-
 #### Micromusic
+
+#### Axoloti

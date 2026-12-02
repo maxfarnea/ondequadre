@@ -1,6 +1,6 @@
 ---
 title: INSTALLAZIONE PATH FESTIVAL 2014
-tags: [installazione, sperimentazione, drone, performance, creativecoding, arduino, generative, algoritmi, noise, elettronica]
+tags: [installazione, sperimentazione, drone, performance, creativecoding, arduino, generative, algoritmi, noise, elettronica, apc]
 category: installation
 date: 2015-05-17
 status: final

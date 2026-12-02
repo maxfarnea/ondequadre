@@ -4,10 +4,10 @@
 #
 # Formato: <slug>: <etichetta>   (righe vuote e # sono commenti)
 
+maxfarnea: About Me
 exploration: Esplorazione
 coding: Codice Creativo
 installation: Installazioni
 live: Live
 music: Musica
-maxfarnea: MaxFarnea
 project: Progetti

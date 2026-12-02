@@ -1,6 +1,6 @@
 ---
 title: ATARI PUNK CONSOLE
-tags: [suoni, sperimentazione, drone, lofi, DIY, noise, elettronica]
+tags: [suoni, sperimentazione, drone, lofi, DIY, noise, elettronica, apc]
 category: project
 date: 2013-03-09
 status: final

@@ -1,6 +1,6 @@
 ---
 title: SOUND DESTRUCTION UNIT
-tags: [suoni, drone, synth, glitch, sperimentazione, circuitbending, DIY, noise, elettronica]
+tags: [suoni, drone, synth, glitch, sperimentazione, circuitbending, DIY, noise, elettronica, cracklebox]
 category: project
 date: 2015-05-27
 status: final
