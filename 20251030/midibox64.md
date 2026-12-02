@@ -1,5 +1,5 @@
 ---
-title: MIDIBOX64, UNA CONTROL SURFACE CHE ASPETTA DI DIVENTARE ALTRO
+title: MIDIBOX 64, UNA CONTROL SURFACE CHE ASPETTA DI DIVENTARE ALTRO
 tags: [DIY, MIDI, coding, elettronica, microcontrollori]
 category: project
 date: 2025-10-30
