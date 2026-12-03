@@ -27,7 +27,7 @@ EXCLUDED_FILES = {"index.md", "brief.md", "how-to.md", "obsidian-config.md", "to
 
 # sorgente dell'introduzione mostrata in home (pagina "about" vera e propria)
 HOME_INDEX = "index.md"
-HOME_INTRO = "20121208/introduzione.md"
+HOME_INTRO = "20050408/introduzione.md"
 
 # slug canonico di categoria -> etichetta mostrata nell'indice
 # (unica fonte: .github/scripts/categories.txt, insieme a CategoriesAndTags.tsx)
