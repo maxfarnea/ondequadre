@@ -1,7 +1,7 @@
 ---
 title: "ELISHA GRAY"
 tags: [elishagray, musica]
-category: aboutme
+category: maxfarnea
 date: 2006-03-15
 status: final
 author: Max Farnea
