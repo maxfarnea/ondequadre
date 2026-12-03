@@ -1,6 +1,6 @@
 ---
 title: "ELISHA GRAY"
-tags: [elishagray, musica]
+tags: [elishagray]
 category: maxfarnea
 date: 2006-03-15
 status: final
