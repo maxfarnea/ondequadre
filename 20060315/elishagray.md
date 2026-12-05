@@ -11,30 +11,35 @@ description: "Manifesto"
 
 ![](../imgs/logo_elisha.jpg)
 
+Elisha Gray e' musica elettronica, intesa nel senso piu' ampio e sfaccettato del termine, dall'ambient alla dance, dal synth pop anni 80 all'industrial, il tutto tessuto e reso coerente in un'unica proposta musicale.
+Elisha Gray nasce da persone che hanno conosciuto e vissuto molte correnti d'avanguardia e di nicchia della musica elettronica. Per questo Elisha Gray non si caratterizza semplicemente per delle citazioni dotte o ricercate, ma per l'impegno e il desiderio di rielaborare e riproporre tanto le stesse sperimentazioni, suoni e concetti proposti dai pionieri dell' elettronica quanto il background musicale di alcuni movimenti di cultura o meglio di controcultura quali  il cyberpunk e la demo scene. Le performance di Elisha Gray comprendono quindi l'utilizzo di sintetizzatori e generatori autocostruiti, videogiochi ed hardware retro, campionatori e contrasti tra suoni e voci puliti o pesantemente effettati.
+
+![](../imgs/bwDSCN3234.JPG)
+
 #### MANIFESTO
 
-1. Elisha Gray ragiona, progetta e agisce come un’ unica entità.
+01. Elisha Gray thinks, plans and acts as one single entity.
 
-2. Il genere musicale di Elisha Gray è definito Techno-Crossover e combina insieme elementi electropop, tecnopop, industrial, drum ‘n bass etc.
+02. Elisha Gray is techno, drum n bass, industrial, experimental, 8 bit, ambient, drill, idm, noise, whatsoever and as far as electronic music is concerned (we always do what we want).
 
-3. Elisha Gray si riappropria della tradizione e delle sonorità della musica elettronica europea dei primi anni 80 (Kraftwerk, Cabaret Voltaire, Depeche Mode, Pankow, Underworld, ecc.) per contaminarle con le nuove tendenze e le sperimentazioni emerse in America verso la fine degli anni 90 (Nine Inch Nails) e di ritorno in Europa con la scena ambient trip hop – drum ‘n bass (Orbital, Future Sound of London, Autechre e Aphex Twin).
+03. Elisha Gray is a four-dimensional simple concept.
 
-4. Elisha Gray è cosmopolita. I messaggi di Elisha Gray sono principalmente entronautici: riguardano il rapporto uomo - macchina (con elementi di nichilismo e distopia di derivazione cyberpunk) e uomo – altro (con elementi tipici dell’esistenzialismo europeo).
+04. Elisha Gray lives in troubled times (as you do).
 
-5. Elisha Gray è consapevole di esistere e di vivere in un’epoca segnata dalla crisi: sociale, culturale, economica, individuale. In un’epoca in cui nessuna valida alternativa sembra comparire all’orizzonte, Elisha Gray affronta ogni sfida come se fosse l’ultima, con tutta la sincerità di cui è capace, indeformabile nell’offrire a chi lo vorrà ascoltare le sue molteplici, multiforme debolezze.
+05. Elisha Gray doesnt lie: a lie is a pointless waste of time and energy and they are both running out.
 
-6. Per Elisha Gray mentire o dissimulare è un’inutile perdita di energia. E di energia, in questo mondo, è meglio fare provvista perché il tempo stringe.
+06. Elisha Gray is midi precision with a rock n roll attitude.
 
-7. Le sonorità di Elisha Gray sono elettroniche, industriali; con Elisha Gray ritorna il riff portante che distingue la migliore musica degli anni 80; ad Elisha Gray piace inoltre sbilanciarsi verso sonorità essenziali e minimaliste. L’approccio di Elisha Gray alla sua musica si fonde su cultura e attitudine, precisione MIDI ed enfasi rock. Alterna la tensione della voce parlata a quella della voce cantata e poi processata digitalmente, in un connubio che chiede soltanto di essere “preso” oppure “lasciato”. Purtroppo Elisha Gray non concede all’ascoltatore mediazioni o edulcorazioni di sorta, contrarie al suo stile e alla sua personalità.
+07. Elisha Gray endorses internet, video conceptual art, nice propellerhead stuff and real keys, mixed literature, vocoded voices, some beeps, some lyrics, Stanley Kubrick, a 1000hz tone, black and orange dresses etc.
 
-8. Le influenze letterarie di Elisha Gray sedimentano in un caos espressivo che trova nella confusione della forza e nella forza della confusione la sua ragione di essere.
+08. Elisha Gray doesnt represent any orthodoxy or political direction (well, we know this affirmation is both things but we dont care).
 
-9. Il look di Elisha Gray è uniforme; predomina il nero e al più un altro colore.
+09. Elisha Gray is like a tesseract (this is for people who wants to figure out something more than four blurred faces).
 
-10. Per Elisha Gray l’utilizzo dei media è fondamentale; la componente video - telematica può essere di volta in volta il completamento della musica o il suo motivo ispiratore.
+10. Elisha Gray plays live, sometimes.
 
-11. Elisha Gray non rappresenta nessuna ortodossia se non la propria.
+11. Elisha Gray can be more often found recording and mixing in a not so expansive home based studio facility.
 
-12. Elisha Gray è un collettivo. Un cubo che indeformabile si sposta nei tempi e nei luoghi. Subisce attriti e trazioni ma in sostanza non cambia mai.
+12. Elisha Gray will keep quiet until next album is released. 
 
-
+![](../imgs/bwDSCN3199.JPG)
