@@ -7,13 +7,6 @@ status: final
 author: Max Farnea
 description: "Il MOS 6581, il chip sonoro del Commodore 64, al comando di un microcontrollore: MIDIbox SID, il synth autocostruito nel 2006 sulla piattaforma MIDIbox. I regist"
 ---
-# MIDIBOX SID, IL CHIP DEL COMMODORE 64 IN UN SYNTH MIDI
-
-*Pubblicato: 2025-09-10*
-
-**Tag:** sintetizzatore, do it yourself, DIY, MIDI, programmazione, elettronica, microcontrollori, fai da te, synth, c64, chiptune
-
----
 
 ![](../imgs/DSCN1586.JPG)
 
