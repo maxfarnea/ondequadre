@@ -1,6 +1,6 @@
 ---
 title: MIDISPEAK, UNA PORTA MIDI PER IL GRILLO PARLANTE
-tags: [circuitbending, DIY, elettronica, MIDI, chiptune, micromusic, glitch, lofi]
+tags: [microcontrollori, DIY, elettronica, MIDI, chiptune, micromusic, glitch, lofi]
 category: project
 date: 2026-03-21
 status: final
@@ -22,7 +22,7 @@ Il MIDISpeak offre due modalità di funzionamento. In **ROM Mode** le note MIDI 
 Il Grillo Parlante (o Speak & Spell come si chiama la sua versione americana) è sempre stato al centro di sperimentazioni e modifiche, dalla famosa scena in E.T. in cui viene usato per 'telefonare a casa', ai progetti di **Reed Ghazala** nel suo libro **Circuit-Bending
 Build Your Own Alien Instruments** e le varie customizzazioni di **Casper Electronics**.
 
-Ma perché comprare un kit per modificare un giocattolo quando per la scena del circuit bending questo è uno degli esempi più famosi di macchina da sabotare? Perché il circuit bending brutale è una strada, e la conservazione è un'altra. Il Grillo Parlante, per me, non era un oggetto di scarto ma ha una storia, e volevo che restasse riconoscibile, con porta MIDI in più, ma integro. Il kit rispetta la macchina: si aggiunge, non sottrae. 
+Ma perché comprare un kit per modificare un giocattolo quando per la scena del circuit bending questo è uno degli esempi più famosi di macchina da sabotare? Perché il circuit bending brutale è una strada, e la conservazione è un'altra. Il Grillo Parlante, per me, non era un oggetto di scarto ma ha una storia, e volevo che restasse riconoscibile, con porta MIDI in più, ma integro. Il kit rispetta la macchina: si aggiunge, non modifica. 
 
 All'interno del Grillo Parlante c'è abbastanza posto per la scheda del retrofit MIDI, e basta saldare pochi fili per l'alimentazione e per accedere alle linee di controllo. L'unico intervento invasivo è il foro per la presa DIN MIDI a 5 poli.
 

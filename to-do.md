@@ -11,13 +11,6 @@ Rifare video e registrazioni audio, linkare repo github
 Rifare video, magari con plastic hearth
 
 
-#### 20130312 Tamagotchi Mannaro
-
-Trovata recensione online:
-
-https://cdm.link/tamagatchi-mannaro-diy-soundbox-based-on-forrest-mims-atari-punk-console/
-
-
 #### 20140631 Album Drop Paths
 
 Integrare con recensione. Far analizzare album per tag generi
@@ -36,18 +29,16 @@ Aggiungere screenshot
 
 #### 20150527 Sound Destruction Unit
 
-Integrare con recensioni
-
-https://fotosisdiy.blogspot.com/2007/11/interview-max-farnea-creator-of-sound.html
-
-https://cdm.link/handmade-gems-from-the-cdm-flickr-group-sound-destruction-and-c64/
-
 Cercare di fare altri video
 
 
 #### 20150523 Installazione Drummond Gate
 
-fare video. L'analisi del codice dice di verificare
+fare video. L'analisi del codice dice di verificare stereofonia
+
+#### MACCHINA HARMONIOSA
+
+bugfix
 
 #### MIDIBOX
 
@@ -79,10 +70,16 @@ Cercare data pubblicazione e far analizzare le tracce per tag generi
 
 #### Sessioni LSDJ/Tracker
 
-#### Theremin Ottici
-
 #### Theremin
 
 #### Micromusic
 
 #### Axoloti
+
+#### Sketches Processing: terrain, mandelbrot, perlin noise
+
+#### Mantaray
+
+#### BitMovie
+
+#### The Party
