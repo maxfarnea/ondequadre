@@ -104,7 +104,7 @@ CategoriesAndTags.css = `
   text-decoration: none;
 }
 .categories-and-tags a.internal.tag-link::before {
-  content: "#";
+  content: "- ";
   color: var(--secondary);
 }
 .categories-and-tags .cat-count {

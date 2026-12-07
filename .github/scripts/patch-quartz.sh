@@ -68,12 +68,17 @@ perl -0pi -e 's#\QComponent.Explorer(),\E#Component.RecentNotes({ limit: 6, show
 perl -0pi -e 's#^    Component\.ArticleTitle\(\),\n    Component\.ContentMeta\(\),\n    Component\.TagList\(\),$#    Component.ConditionalRender({ component: Component.ArticleTitle(), condition: (page) => page.fileData.slug !== "index" }),\n    Component.ConditionalRender({ component: Component.ContentMeta(), condition: (page) => page.fileData.slug !== "index" }),\n    Component.ConditionalRender({ component: Component.TagList(), condition: (page) => page.fileData.slug !== "index" }),#m' \
   quartz.layout.ts
 
-# 4. Titolo del sito in testa alla colonna sinistra, su tutte le pagine,
-#    con la grafia "| ONDE QUADRE |" (patch di PageTitle.tsx)
-if ! grep -q '| ONDE QUADRE |' quartz/components/PageTitle.tsx; then
-  perl -0pi -e 's#\Q      <a href={baseDir}>{title}</a>\E#      <a href={baseDir}>| ONDE QUADRE |</a>#' \
-  quartz/components/PageTitle.tsx
+# 4. Banner di intestazione al centro (titolo grande + sottotitolo) su tutte
+#    le pagine, al posto del PageTitle nella sidebar sinistra (che su mobile
+#    e' comunque nascosta)
+cp -f "$SCRIPT_DIR/quartz-custom/HeaderBanner.tsx" quartz/components/HeaderBanner.tsx
+if ! grep -q 'HeaderBanner' quartz/components/index.ts; then
+  sed -i 's|import PageTitle from "./PageTitle"|import PageTitle from "./PageTitle"\nimport HeaderBanner from "./HeaderBanner"|' quartz/components/index.ts
+  sed -i 's|^  PageTitle,$|  PageTitle,\n  HeaderBanner,|' quartz/components/index.ts
 fi
+sed -i 's|^  header: \[\],|  header: [Component.HeaderBanner()],|' quartz.layout.ts
+# via il titolo dalla sidebar sinistra (entrambi i layout)
+perl -0pi -e 's#^    Component\.PageTitle\(\),\n##mg' quartz.layout.ts
 
 # 5. Stili per le card della home
 if ! grep -q 'post-cards' quartz/styles/custom.scss; then
@@ -361,8 +366,10 @@ grep -q 'locale: "it-IT"' quartz.config.ts
 ! grep -q 'Component.Graph' quartz.layout.ts
 ! grep -q 'Component.Explorer' quartz.layout.ts
 grep -q 'ConditionalRender({ component: Component.ArticleTitle' quartz.layout.ts
-grep -E -q '^ *Component\.PageTitle\(\),' quartz.layout.ts && ! grep -q 'component: Component.PageTitle()' quartz.layout.ts
-grep -q '| ONDE QUADRE |' quartz/components/PageTitle.tsx
+grep -q 'header: \[Component.HeaderBanner()\]' quartz.layout.ts
+! grep -q 'Component.PageTitle()' quartz.layout.ts
+grep -q 'header-banner-title' quartz/components/HeaderBanner.tsx
+grep -q 'HeaderBanner' quartz/components/index.ts
 grep -q 'introduzione' quartz.layout.ts
 [ "$(grep -c 'Component.ArticleTitle' quartz.layout.ts)" -eq 2 ]  # content layout (filtrato) + list layout
 [ "$(grep -c 'Component.CategoriesAndTags()' quartz.layout.ts)" -eq 2 ]  # right di entrambi i layout
