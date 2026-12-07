@@ -1,6 +1,6 @@
 ---
 title: TAMAGOTCHI MANNARO
-tags: [suoni, drone, sperimentazione, circuitbending, glitch, lofi, DIY, noise, elettronica, clacklebox, apc]
+tags: [suoni, drone, sperimentazione, circuitbending, glitch, lofi, DIY, noise, elettronica, cracklebox, apc]
 category: project
 date: 2013-03-12
 status: final
