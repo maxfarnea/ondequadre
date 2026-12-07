@@ -380,6 +380,23 @@ html body .page > div#quartz-body div.sidebar.left {
 EOF
 fi
 
+# 8d. Il tema forza .center a min/max-width:100% e non assegna la grid-area
+#     alla colonna centrale (la mette su .center>article, che non e' un
+#     elemento della griglia): la colonna esce dalla sua traccia e si stende
+#     sotto le sidebar. Ripristiniamo il comportamento nativo di Quartz.
+if ! grep -q 'colonna centrale in griglia' quartz/styles/custom.scss; then
+cat >> quartz/styles/custom.scss <<'EOF'
+
+// colonna centrale in griglia: nella sua traccia, senza larghezza forzata
+.page > #quartz-body .center,
+html body .page > div#quartz-body div.center {
+  grid-area: grid-center;
+  min-width: 0;
+  max-width: none;
+}
+EOF
+fi
+
 # --- Controprove: fallisce loud se una patch non ha preso --------------------
 grep -q 'pageTitle: "Onde Quadre"' quartz.config.ts
 grep -q 'locale: "it-IT"' quartz.config.ts
