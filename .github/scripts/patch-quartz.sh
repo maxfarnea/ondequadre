@@ -397,6 +397,25 @@ html body .page > div#quartz-body div.center {
 EOF
 fi
 
+# 8e. Allineamento verticale in testa alle colonne: la barra di ricerca
+#     (sidebar sinistra), il banner ONDE QUADRE (centro) e la scritta
+#     "Categorie" (sidebar destra) devono partire alla stessa altezza.
+#     Il tema dà alla sidebar destra lo stesso padding-top della sinistra
+#     (6rem), ma il componente Categorie ha margini interni che lo spingono
+#     in basso: compensiamo riducendo il padding-top a 3.5rem.
+if ! grep -q 'allineamento intestazioni' quartz/styles/custom.scss; then
+cat >> quartz/styles/custom.scss <<'EOF'
+
+// allineamento intestazioni: "Categorie" alla quota della barra di ricerca
+@media (min-width: 800px) {
+  .page > #quartz-body .sidebar.right,
+  html body .page > div#quartz-body div.sidebar.right {
+    padding-top: 3.5rem;
+  }
+}
+EOF
+fi
+
 # --- Controprove: fallisce loud se una patch non ha preso --------------------
 grep -q 'pageTitle: "Onde Quadre"' quartz.config.ts
 grep -q 'locale: "it-IT"' quartz.config.ts
