@@ -218,14 +218,21 @@ perl -0pi -e 's#^ +\{ Component: Component\.Darkmode\(\) \},\n##mg' quartz.layou
 #    oppure stili midnight di default. Il tema e' il file _index.scss del repo
 #    saberzero1/quartz-themes (il publish.css nella stessa cartella e' per
 #    Obsidian Publish e non va usato).
+#    Se esiste quartz-custom/theme-<nome>.scss (conversione completa con
+#    palette, come produce @quartz-themes/core) si usa quella al posto del
+#    legacy _index.scss, che da solo non definisce le variabili obsidian.
 if [ -n "${QUARTZ_THEME:-}" ]; then
   echo "patch-quartz: tema esterno '$QUARTZ_THEME'"
   mkdir -p quartz/styles/themes
-  curl -fsSL -o quartz/styles/themes/_index.scss \
-    "https://raw.githubusercontent.com/saberzero1/quartz-themes/master/themes/${QUARTZ_THEME}/_index.scss"
-  if ! grep -q '@use "sass' quartz/styles/themes/_index.scss; then
-    echo "patch-quartz: download del tema '$QUARTZ_THEME' fallito" >&2
-    exit 1
+  if [ -f "$SCRIPT_DIR/quartz-custom/theme-${QUARTZ_THEME}.scss" ]; then
+    cp -f "$SCRIPT_DIR/quartz-custom/theme-${QUARTZ_THEME}.scss" quartz/styles/themes/_index.scss
+  else
+    curl -fsSL -o quartz/styles/themes/_index.scss \
+      "https://raw.githubusercontent.com/saberzero1/quartz-themes/master/themes/${QUARTZ_THEME}/_index.scss"
+    if ! grep -q '@use "sass' quartz/styles/themes/_index.scss; then
+      echo "patch-quartz: download del tema '$QUARTZ_THEME' fallito" >&2
+      exit 1
+    fi
   fi
   if ! grep -q '@use "./themes";' quartz/styles/custom.scss; then
     sed -i 's#@use "./base.scss";#@use "./base.scss";\n@use "./themes";#' quartz/styles/custom.scss
@@ -328,7 +335,7 @@ cat >> quartz/styles/custom.scss <<'EOF'
 
   // 6. Sfondo: il gradient "fixed" perde la copertura su mobile
   body {
-    background: #1c1c1c; // tinta piatta, stesso grigio scuro
+    background: var(--light); // tinta piatta, segue il tema attivo
   }
 
   // 7. Card: restano una sotto l'altra (come le vedi ora, che ti piacciono)

@@ -59,6 +59,10 @@ jobs:
 
       - name: Patch layout e configurazione Quartz
         run: bash vault/.github/scripts/patch-quartz.sh quartz
+        # Tema 80s-neon di quartz-themes. Per tornare allo stile midnight
+        # basta rimuovere/env svuotare questa variabile.
+        env:
+          QUARTZ_THEME: 80s-neon
 
       - name: Build
         working-directory: quartz
