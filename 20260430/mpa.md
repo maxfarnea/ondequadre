@@ -11,7 +11,7 @@ description: "Il secondo kit Highly Liquid: un adattatore MIDI che converte mess
 
 ![](../imgs/DSCN5226.JPG)
 
-Nel post sul [Grillo Parlante](../20260321/speak-and-spell.md) raccontavo del MIDISpeak, il primo kit Highly Liquid che ho costruito. Non è stato l'unico: ne comprai un altro, chiamato **MPA** e tecnicamente è un "4 x Potentiometer Output MIDI Decoder". Le sua caratteristiche sono **4 uscite di resistenza variabile** a 128 step e **8 uscite logiche digitali** a 5 volt. Tutte mappabili su eventi MIDI.
+Nel post sul [Grillo Parlante](../20260321/speak-and-spell.md) raccontavo del MIDISpeak, il primo kit Highly Liquid che ho costruito. Non è stato l'unico: ne comprai un altro, chiamato **MPA** e tecnicamente è un "4 x Potentiometer Output MIDI Decoder". Le sue caratteristiche sono **4 uscite di resistenza variabile** a 128 step e **8 uscite logiche digitali** a 5 volt. Tutte mappabili su eventi MIDI.
 
 L'ho configurata per interfacciarla con la mia [Sound Destruction Unit](../20150527/sound-destruction-unit.md) e con il mio Commodore 64 con doppio SID e Prophet 64.
 
