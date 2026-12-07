@@ -37,7 +37,8 @@ const CategoriesAndTags: QuartzComponent = ({
 
   const label = (c: string) => CATEGORY_LABELS[c] ?? c
   const link = (slug: string) => resolveRelative(fileData.slug!, `tags/${slug}` as FullSlug)
-  const cats = [...catCounts].sort((a, b) => a[0].localeCompare(b[0]))
+  // ordine alfabetico sull'etichetta mostrata, non sullo slug
+  const cats = [...catCounts].sort((a, b) => label(a[0]).localeCompare(label(b[0])))
   const tags = [...tagCounts].sort((a, b) => a[0].localeCompare(b[0]))
 
   if (cats.length === 0 && tags.length === 0) return null

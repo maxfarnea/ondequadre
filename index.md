@@ -7,6 +7,8 @@ description: "Blog di Max Farnea su musica sperimentale, elettronica, circuit be
 
 Blog di Max Farnea su musica sperimentale, elettronica, circuit bending e autocostruzione.
 
+[Indice per categorie](categorie.md)
+
 ---
 
 ```dataview

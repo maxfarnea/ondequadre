@@ -9,7 +9,9 @@ Obsidian); questo script, eseguito solo in CI prima del build Quartz:
   3. ricostruisce la home: contenuto di 20121208/introduzione.md, un
      separatore e un indice a card (thumbnail, titolo, data, categoria);
   4. scrive post-thumbs.json (slug -> prima immagine), usato dal componente
-     TagContent patchato per le card delle pagine tag.
+     TagContent patchato per le card delle pagine tag;
+  5. rigenera la pagina categorie: sezioni in ordine alfabetico (etichetta),
+     post in ordine di data.
 
 Uso: python3 generate_index.py <dir-content-di-quartz>
 """
@@ -28,6 +30,10 @@ EXCLUDED_FILES = {"index.md", "brief.md", "how-to.md", "obsidian-config.md", "to
 # sorgente dell'introduzione mostrata in home (pagina "about" vera e propria)
 HOME_INDEX = "index.md"
 HOME_INTRO = "20050408/introduzione.md"
+
+# pagina indice per categoria (in Obsidian ha il blocco dataview, qui viene
+# rigenerata in HTML statico)
+CATEGORIES_PAGE = "categorie.md"
 
 # slug canonico di categoria -> etichetta mostrata nell'indice
 # (unica fonte: .github/scripts/categories.txt, insieme a CategoriesAndTags.tsx)
@@ -154,11 +160,43 @@ def rewrite_home(content: Path, posts: dict) -> bool:
     fm = m.group(0) if m else ""
     if not fm.endswith("\n"):
         fm += "\n"
-    body = intro + ("\n\n" if intro else "") + "---\n\n" + build_cards(posts)
+    body = (intro + ("\n\n" if intro else "") + "---\n\n"
+            + f"[Indice per categorie]({CATEGORIES_PAGE[:-3]})\n\n" + build_cards(posts))
     index_file.write_text(fm + "\n" + body, encoding="utf-8")
     changed = True
     print(f"  {HOME_INDEX}: rigenerata (introduzione + {len(posts)} card candidate)")
     return changed
+
+
+def rewrite_categories(content: Path, posts: dict) -> bool:
+    """Ricostruisce la pagina categorie: una sezione per categoria, in ordine
+    alfabetico sull'etichetta mostrata, con i post in ordine di data."""
+    cat_file = content / CATEGORIES_PAGE
+    if not cat_file.exists():
+        return False
+    text = cat_file.read_text(encoding="utf-8")
+    m = FM_RE.match(text)
+    fm = m.group(0) if m else ""
+    if fm and not fm.endswith("\n"):
+        fm += "\n"
+    groups: dict = {}
+    for path, fields in posts.items():
+        if path.endswith(".en.md"):
+            continue
+        cat = (fields.get("category") or "").strip()
+        groups.setdefault(cat, []).append((path, fields))
+    lines = []
+    for cat in sorted(groups, key=lambda c: (CATEGORY_LABELS.get(c, c).lower(), c.lower())):
+        label = CATEGORY_LABELS.get(cat, cat)
+        lines += [f"## {label}", ""]
+        for path, fields in sorted(groups[cat], key=lambda p: p[1].get("date", ""), reverse=True):
+            title = fields.get("title", path)
+            date = fields.get("date", "")
+            lines.append(f"- [{title}]({path[:-3]})" + (f" — {date}" if date else ""))
+        lines.append("")
+    cat_file.write_text(fm + "\n" + "\n".join(lines), encoding="utf-8")
+    print(f"  {CATEGORIES_PAGE}: rigenerata ({len(groups)} categorie)")
+    return True
 
 
 def add_category_to_tags(content: Path, posts: dict) -> bool:
@@ -237,6 +275,7 @@ def main() -> int:
     strip_body_duplicates(content, posts)
     add_category_to_tags(content, posts)
     rewrite_home(content, posts)
+    rewrite_categories(content, posts)
     write_thumb_manifest(posts)
     return 0
 

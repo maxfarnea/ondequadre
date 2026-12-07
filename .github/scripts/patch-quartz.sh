@@ -60,7 +60,7 @@ fi
 perl -0pi -e 's#  right: \[\],#  right: [Component.CategoriesAndTags()],#g' quartz.layout.ts
 
 # 2. Sidebar: post recenti (senza home e introduzione) al posto dell'albero file
-perl -0pi -e 's#\QComponent.Explorer(),\E#Component.RecentNotes({ limit: 6, showTags: false, filter: (f) => f.slug !== "index" \&\& f.slug !== "introduzione" }),#g' \
+perl -0pi -e 's#\QComponent.Explorer(),\E#Component.RecentNotes({ limit: 6, showTags: false, filter: (f) => f.slug !== "index" \&\& f.slug !== "introduzione" && f.slug !== "categorie" }),#g' \
   quartz.layout.ts
 
 # 3. Pagina indice: niente titolo/data/tag al centro (la home e' solo
