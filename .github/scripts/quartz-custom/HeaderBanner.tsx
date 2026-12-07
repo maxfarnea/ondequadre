@@ -10,7 +10,7 @@ const HeaderBanner: QuartzComponent = ({ fileData, displayClass }: QuartzCompone
   return (
     <div class={classNames(displayClass, "header-banner")}>
       <a href={baseDir} class="header-banner-link">
-        <span class="header-banner-title">Onde Quadre</span>
+        <span class="header-banner-title">ONDE QUADRE</span>
         <span class="header-banner-sub">Diario da un laboratorio</span>
       </a>
     </div>
@@ -36,10 +36,10 @@ HeaderBanner.css = `
   display: block;
   font-family: var(--headerFont);
   font-weight: 700;
-  font-size: 2.2rem;
-  line-height: 1.2;
+  font-size: 3.4rem;
+  line-height: 1.15;
   color: var(--dark);
-  letter-spacing: 0.02em;
+  letter-spacing: 0.04em;
 }
 
 .header-banner-link:hover .header-banner-title {
@@ -48,8 +48,8 @@ HeaderBanner.css = `
 
 .header-banner-sub {
   display: block;
-  margin-top: 0.3rem;
-  font-size: 1rem;
+  margin-top: 0.4rem;
+  font-size: 1.3rem;
   font-style: italic;
   color: var(--gray);
 }
