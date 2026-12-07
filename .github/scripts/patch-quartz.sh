@@ -366,6 +366,20 @@ cat >> quartz/styles/custom.scss <<'EOF'
 EOF
 fi
 
+# 8c. Via il bordo destro azzurro che il tema mette sulla sidebar sinistra
+#     (asimmetrico: la destra non ha bordo sinistro). Serve la stessa catena
+#     del tema (html body ...) per vincere sulla sua regola.
+if ! grep -q 'bordo sidebar sinistra' quartz/styles/custom.scss; then
+cat >> quartz/styles/custom.scss <<'EOF'
+
+// bordo sidebar sinistra: via, per simmetria con la destra
+.page > #quartz-body .sidebar.left,
+html body .page > div#quartz-body div.sidebar.left {
+  border-right: none;
+}
+EOF
+fi
+
 # --- Controprove: fallisce loud se una patch non ha preso --------------------
 grep -q 'pageTitle: "Onde Quadre"' quartz.config.ts
 grep -q 'locale: "it-IT"' quartz.config.ts
