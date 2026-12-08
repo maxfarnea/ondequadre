@@ -6,7 +6,7 @@ date: 2026-11-19
 status: final
 author: Max Farnea
 cover: ../imgs/Sonic-Pi_9.png
-description: "Il live coding: eseguire musica scrivendo codice in diretta, davanti al pubblico, a schermo aperto. Il manifesto TOPLAP, algorave, Sonic Pi e i pattern generat"
+description: "E' possibile 'suonare' dal vivo con un linguaggio di programmazione, scrivendo le istruzioni in diretta e proiettando lo schermo davanti al pubblico"
 ---
 
 ![](../imgs/Sonic-Pi_9.png)
