@@ -11,13 +11,11 @@ description: "Il secondo kit Highly Liquid: un adattatore MIDI che converte mess
 
 ![](../imgs/DSCN5226.JPG)
 
-Nel post sul [Grillo Parlante](../20260321/speak-and-spell.md) raccontavo del MIDISpeak, il primo kit Highly Liquid che ho costruito. Non è stato l'unico: ne comprai un altro, chiamato **MPA** e tecnicamente è un "4 x Potentiometer Output MIDI Decoder". Le sue caratteristiche sono **4 uscite di resistenza variabile** a 128 step e **8 uscite logiche digitali** a 5 volt. Tutte mappabili su eventi MIDI.
+Nel post sul [Grillo Parlante](../20260321/speak-and-spell.md) raccontavo del MIDISpeak, il primo kit Highly Liquid che ho costruito. Non è stato l'unico: ne comprai un altro, chiamato **MPA**. Le sue caratteristiche sono **4 uscite di resistenza variabile** a 128 step e **8 uscite logiche digitali** a 5 volt. Tutte mappabili su eventi MIDI.
 
 L'ho configurata per interfacciarla con la mia [Sound Destruction Unit](../20150527/sound-destruction-unit.md) e con il mio Commodore 64 con doppio SID e Prophet 64.
 
-Nell'integrazione con la **SDU** un'uscita digitale della MPA funziona da **clock esterno** per il sequencer della macchina (nella pagina del kit, tra le applicazioni dichiarate, c'era proprio "MIDI-to-DIN Sync conversion").
-
-I potenziometri digitali, invece, non li ho usati per sostituire i potenziometri fissi della macchina: li ho collegati **in parallelo**, tramite boccole, ai circuiti degli oscillatori e del filtro. E' una soluzione che non pretende di essere ottimale, il pot digitale e il pot fisso si contendono lo stesso nodo, ma per sperimentare era esattamente ciò che mi serviva: parametri di una macchina chiusa che diventano raggiungibili da MIDI, senza saldare dentro la SDU più di quanto già non fosse.
+Nell'integrazione con la **SDU** un'uscita digitale della MPA funziona da **clock esterno** per il sequencer della macchina. I potenziometri digitali, invece, non li ho usati per sostituire i potenziometri fissi della macchina: li ho collegati **in parallelo**, tramite boccole, ai circuiti degli oscillatori e del filtro. E' una soluzione che non pretende di essere ottimale, il potenziometro digitale e il potenziometro fisso si contendono lo stesso nodo, ma per sperimentare era esattamente ciò che mi serviva: i parametri della mia macchina diventavano gestibili via MIDI.
 
 ![](../imgs/DSCN0728.JPG)
 
