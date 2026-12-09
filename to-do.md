@@ -62,10 +62,6 @@ Cercare data pubblicazione e far analizzare le tracce per tag generi
 
 #### Bit Pattern
 
-#### Canvas Sketch (Bruno Imbrizi)
-
-#### The Coding Train
-
 #### C64 Double SID
 
 #### Sessioni LSDJ/Tracker
