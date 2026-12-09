@@ -6,7 +6,7 @@ date: 2022-12-20
 status: final
 author: Max Farnea
 cover: ../imgs/the-coding-train.png
-description: "Con l'aggettivo micromusica (termine coniato da Carl Alias Gino Esposto responsabile project management di micromusic.net) s'intende l'attitudine a comporre e suonare avvalendosi di strumenti musicali non professionali"
+description: "Io amo programmare ma avevo bisogno di qualcosa di creativo e stimolante, anche fine a se stesso, ma che mi facesse confrontare con scenari e problematiche che di solito non devo considerare"
 ---
 
 ![](../imgs/the-coding-train.png)
