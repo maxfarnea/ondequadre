@@ -9,7 +9,7 @@ cover: ../imgs/11038475_10152428226607824_3756785312400077684_n.jpg
 description: "The Sound Destruction Unit è un sistema composto da svariati circuiti audio autocostruiti (generatore di pattern, oscillatori, cracklebox, filtri, body contacts"
 ---
 
-**The Sound Destruction Unit** è un sistema composto da svariati circuiti audio autocostruiti (generatore di pattern, oscillatori, cracklebox, filtri, body contacts), assemblati in una valigetta amplificata e interconnessi da prese unipolari come i synth modulari analogici. Ogni controllo principale è esposto tramite un'interfaccia per essere pilotato tramite segnali TTL esterni e potenziometri digitali gestiti via MIDI grazie ad un'interfaccia sempre autocostruita.
+**The Sound Destruction Unit** è un sistema composto da svariati circuiti audio autocostruiti (generatore di pattern, oscillatori, [cracklebox](../20130116/cracklebox.md), filtri, body contacts), assemblati in una valigetta amplificata e interconnessi da prese unipolari come i synth modulari analogici. Ogni controllo principale è esposto tramite un'interfaccia per essere pilotato tramite segnali TTL esterni e potenziometri digitali gestiti via MIDI grazie ad un'interfaccia sempre autocostruita.
 
 ![](../imgs/DSCN1522.JPG)
 
