@@ -11,7 +11,7 @@ description: "Per trovare nuove sfide e stimoli in ambito di creative coding ho 
 
 ![](../imgs/bruno-imbrizi.png)
 
-Per trovare nuove sfide e stimoli in ambito di creative coding ho seguito un corso di Bruno Imbrizi (lo trovate [qui](https://www.domestika.org/en/courses/2729-creative-coding-making-visuals-with-javascript)) intitolato **Creative Coding: Making Visuals with JavaScript**.
+Per trovare ulteriori sfide e stimoli in ambito di creative coding ho seguito un corso di Bruno Imbrizi (lo trovate [qui](https://www.domestika.org/en/courses/2729-creative-coding-making-visuals-with-javascript)) intitolato **Creative Coding: Making Visuals with JavaScript**.
 
 Volevo provare un nuovo percorso, partendo da zero con tool che non avevo mai usato e con una impostazione sviluppata da un graphic designer più che da un programmatore di software che gira su un server quale sono io in ambito lavorativo.
 
