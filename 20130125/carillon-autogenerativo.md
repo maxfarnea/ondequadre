@@ -1,6 +1,6 @@
 ---
 title: UN CARILLON AUTOGENERATIVO CON ARDUINO
-tags: [arduino, DIY, algoritmi, coding, generative]
+tags: [arduino, DIY, algoritmi, creativecoding, generative]
 category: project
 date: 2013-01-25
 status: final
