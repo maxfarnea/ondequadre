@@ -27,6 +27,4 @@ Premendo uno dei tasti si fa riprodurre a uno dei dischi un segnale generato da 
 
 [![](https://img.youtube.com/vi/TOMGKLSY2wo/hqdefault.jpg)](https://www.youtube.com/watch?v=TOMGKLSY2wo)
 
-Questo strumento è ancora un work in progress, anche se l'ho già utilizzato ad esempio nella parte finale di Hardiscophone, che potete ascoltare qua sotto.  
-
-[![](../imgs/bc-placeholder.png)](https://maxfarnea.bandcamp.com/track/hardiscophone)
+Questo strumento è ancora un work in progress, anche se l'ho già utilizzato ad esempio nella parte finale di Hardiscophone, una traccia del mio album [Drop Paths](../20140731/drop-paths.md). La potete ascoltare seguendo questo link su [Bandcamp](https://maxfarnea.bandcamp.com/track/hardiscophone) o [SoundCloud](https://soundcloud.com/maxfarnea/hardiscophone-1)
