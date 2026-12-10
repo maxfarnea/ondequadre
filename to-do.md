@@ -53,12 +53,7 @@ fare traccia audio
 
 #### Album Koogen
 
-Cercare data pubblicazione e far analizzare le tracce per tag generi
-
-
 #### Album D.I.Y.
-
-Cercare data pubblicazione e far analizzare le tracce per tag generi
 
 #### Bit Pattern
 
@@ -67,8 +62,6 @@ Cercare data pubblicazione e far analizzare le tracce per tag generi
 #### Sessioni LSDJ/Tracker
 
 #### Theremin
-
-#### Micromusic
 
 #### Axoloti
 
@@ -79,3 +72,5 @@ Cercare data pubblicazione e far analizzare le tracce per tag generi
 #### BitMovie
 
 #### The Party
+
+#### Tile

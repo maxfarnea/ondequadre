@@ -5,11 +5,11 @@ category: coding
 date: 2022-12-20
 status: final
 author: Max Farnea
-cover: ../imgs/the-coding-train.png
+cover: ../imgs/the-coding-train.jpg
 description: "Io amo programmare ma avevo bisogno di qualcosa di creativo e stimolante, anche fine a se stesso, ma che mi facesse confrontare con scenari e problematiche che di solito non devo considerare"
 ---
 
-![](../imgs/the-coding-train.png)
+![](../imgs/the-coding-train.jpg)
 
 Sono un programmatore e per anni il codice per me è stato sinonimo di una cosa sola: risolvere problemi e implementare soluzioni per i clienti.
 
