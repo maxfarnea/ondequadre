@@ -32,7 +32,12 @@ Il punto di forza del libro, però, non è solo il contenuto: è l'approccio. Sh
 
 Oltre al libro c'è anche un [canale YouTube](https://www.youtube.com/@TheCodingTrain). Il formato è unico: Shiffman davanti a uno sfondo verde, con grafiche che gli spuntano addosso mentre parla, che affronta "coding challenges" in tempo reale e quando sbaglia un calcolo davanti alla camera, lo corregge in diretta, ride, e ti spiega *perché* ha sbagliato. 
 
+[![](https://img.youtube.com/vi/IKB1hWWedMk/hqdefault.jpg)](https://www.youtube.com/watch?v=IKB1hWWedMk)
+[![](https://img.youtube.com/vi/cXgA1d_E-jY/hqdefault.jpg)](https://www.youtube.com/watch?v=cXgA1d_E-jY)
+
 Poi accanto ai challenge ci sono anche veri corsi strutturati, tutti gratuiti.
+
+[![](https://img.youtube.com/vi/70MQ-FugwbI/hqdefault.jpg)](https://www.youtube.com/watch?v=70MQ-FugwbI)
 
 Shiffman stesso è costantemente in dialogo con la community: molti video nascono da richieste degli spettatori. È un ciclo virtuoso di condivisione che somiglia più a un laboratorio aperto che a un canale TV.
 
