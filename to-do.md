@@ -10,12 +10,6 @@ Rifare video e registrazioni audio, linkare repo github
 
 Rifare video, magari con plastic hearth
 
-
-#### 20140631 Album Drop Paths
-
-Integrare con recensione. Far analizzare album per tag generi
-
-
 #### 20150515 Concerto virtuale sulla luna
 
 Integrare con qualche dettaglio in più su film e regista
@@ -50,12 +44,9 @@ fare traccia audio
 
 ### POST DA FARE
 
-
-#### Album Koogen
-
-#### Album D.I.Y.
-
 #### Bit Pattern
+
+#### Bitwise functions
 
 #### C64 Double SID
 
