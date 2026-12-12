@@ -23,6 +23,4 @@ E' un dispositivo molto personale, che non potrò mai replicare, difficile da do
 
 [![](https://img.youtube.com/vi/Es3ATQ5TRTc/hqdefault.jpg)](https://www.youtube.com/watch?v=Es3ATQ5TRTc)
 
-Registrando delle improvvisazioni live eseguite esclusivamente con questo strumento, alle quali ho aggiunto solo un riverbero esterno, ho realizzato un EP gratuito completamente sperimentale distributo da **ManyFeetUnder HomeMadeLabel** che potete ascoltare e scaricare cliccando l'immagine qui sotto.    
-
-[![http://manyfeetunder.bandcamp.com/album/max-farnea-sound-destruction-unit](../imgs/a2533956641_16.jpg) ](http://manyfeetunder.bandcamp.com/album/max-farnea-sound-destruction-unit)
+Registrando delle improvvisazioni live eseguite esclusivamente con questo strumento, alle quali ho aggiunto solo un riverbero esterno, ho realizzato un EP gratuito completamente sperimentale distributo da **ManyFeetUnder HomeMadeLabel** che potete ascoltare o scaricare qui su [Bandcamp](https://manyfeetunder.bandcamp.com/album/max-farnea-sound-destruction-unit).
