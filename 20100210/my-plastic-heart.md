@@ -6,7 +6,7 @@ date: 2010-02-10
 status: final
 author: Max Farnea
 cover: ../imgs/my-plastic-heart.jpg
-description: " "
+description: "Compilation pubblicata da Complete With Surface Noise"
 ---
 
 ![](../imgs/my-plastic-heart.jpg)

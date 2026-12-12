@@ -13,7 +13,7 @@ description: "Compilation curata da Cementimental (artista noise/lo-fi britannic
 
 Compilation curata da Cementimental (artista noise/lo-fi britannico). Il concetto è semplice: 259 tracce, ognuna lunga esattamente un secondo, di chipnoise, chiptune, 8-bit, musica da videogiochi e micromusic.
 
-L'idea è nata su 8bc.org, storico forum della scena chip, come parodia di una compilation di brani da un minuto. Il progetto stesso è un esempio di attitudine punk/DIY, con rilascio "imperfetto ma fuori!" prima della perfezione.
+L'idea è nata su 8bc.org (8bitcollective), storico forum della scena chip, come parodia di una compilation di brani da un minuto. Il progetto stesso è un esempio di attitudine punk/DIY, con rilascio "imperfetto ma fuori!" prima della perfezione.
 
 Ovviamente c'è anche un *mio* secondo.
 
