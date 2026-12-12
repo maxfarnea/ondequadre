@@ -6,7 +6,7 @@ date: 2011-02-27
 status: final
 author: Max Farnea
 cover: ../imgs/1secstupid.jpg
-description: " "
+description: "Compilation curata da Cementimental (artista noise/lo-fi britannico)"
 ---
 
 ![](../imgs/1secstupid.jpg)
