@@ -23,7 +23,7 @@ import sys
 from pathlib import Path
 
 FM_RE = re.compile(r"^---\s*\r?\n(.*?)\r?\n---\s*\r?\n?", re.S)
-KV_RE = re.compile(r"^(title|date|category|description|author):\s*(.*?)\s*$", re.M)
+KV_RE = re.compile(r"^(title|date|category|description|author|cover):\s*(.*?)\s*$", re.M)
 
 EXCLUDED_FILES = {"index.md", "brief.md", "how-to.md", "obsidian-config.md", "to-do.md"}
 
@@ -71,9 +71,26 @@ def collect_posts(content: Path) -> dict:
         fields = parse_frontmatter(text)
         if fields.get("author", "").lower() != "max farnea":
             continue
-        fields["thumb"] = first_image(text, md.parent, content)
+        fields["thumb"] = thumb_url(text, fields, md.parent, content)
         posts[md.relative_to(content).as_posix()] = fields
     return posts
+
+
+def resolve_url(url: str, directory: Path, root: Path) -> str:
+    """URL relativo alla content root; URL assoluti/esterni restano invariati."""
+    url = url.strip()
+    if "://" in url or url.startswith("/"):
+        return url
+    return posixpath.normpath(posixpath.join(directory.relative_to(root).as_posix(), url))
+
+
+def thumb_url(text: str, fields: dict, directory: Path, root: Path) -> str:
+    """Thumbnail per le card: il campo 'cover' del frontmatter se presente,
+    altrimenti la prima immagine del corpo."""
+    cover = fields.get("cover", "")
+    if cover:
+        return resolve_url(cover, directory, root)
+    return first_image(text, directory, root)
 
 
 def first_image(text: str, directory: Path, root: Path) -> str:
@@ -84,10 +101,7 @@ def first_image(text: str, directory: Path, root: Path) -> str:
         m = re.search(r"<img[^>]*src=[\"']([^\"']+)", body)
     if not m:
         return ""
-    url = m.group(1).strip()
-    if "://" in url or url.startswith("/"):
-        return url
-    return posixpath.normpath(posixpath.join(directory.relative_to(root).as_posix(), url))
+    return resolve_url(m.group(1), directory, root)
 
 
 def esc(s: str) -> str:
@@ -122,9 +136,10 @@ def build_cards(posts: dict) -> str:
 
 
 def write_thumb_manifest(posts: dict) -> None:
-    """Manifest slug -> thumbnail (prima immagine del corpo), nello stesso
-    formato delle card della home. Viene copiato in quartz/components/ da
-    patch-quartz.sh e importato da TagContent.tsx per le pagine tag a card."""
+    """Manifest slug -> thumbnail (campo 'cover', altrimenti prima immagine
+    del corpo), nello stesso formato delle card della home. Viene copiato in
+    quartz/components/ da patch-quartz.sh e importato da TagContent.tsx per le
+    pagine tag a card."""
     manifest = {path[:-3]: fields.get("thumb", "") for path, fields in posts.items()}
     out = SCRIPT_DIR / "post-thumbs.json"
     out.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

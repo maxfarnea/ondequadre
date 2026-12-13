@@ -13,8 +13,9 @@ import postThumbs from "../post-thumbs.json"
 // Pagina tag reimplementata con lo stesso grigliato di card della home
 // (markup .post-cards generato da generate_index.py), cosi' filtrare per
 // categoria o tag appare come un filtro dell'indice. Il manifest
-// post-thumbs.json (slug -> prima immagine del corpo) e' generato da
-// generate_index.py e copiato qui da patch-quartz.sh.
+// post-thumbs.json (slug -> thumbnail: campo 'cover', altrimenti prima
+// immagine del corpo) e' generato da generate_index.py e copiato qui da
+// patch-quartz.sh.
 
 const TagContent: QuartzComponent = ({ fileData, allFiles }) => {
   const slug = fileData.slug!
