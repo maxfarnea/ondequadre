@@ -5,7 +5,7 @@ category: project
 date: 2013-01-16
 status: final
 author: Max Farnea
-cover: ../imgs/yt-placeholder.png
+cover: https://img.youtube.com/vi/EO96lK0Fvx4/hqdefault.jpg
 description: "Con il termine Cracklebox (o Kraakdoos) si intende un tipo particolare di dispositivo audio sperimentale introdotto da Michel Waisvisz a metà degli anni 70. Mic"
 ---
 
