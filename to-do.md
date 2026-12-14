@@ -10,17 +10,6 @@ Rifare video e registrazioni audio, linkare repo github
 
 Rifare video, magari con plastic hearth
 
-#### 20150515 Concerto virtuale sulla luna
-
-Integrare con qualche dettaglio in più su film e regista
-
-https://www.imdb.com/it/title/tt0342711/
-
-https://en.wikipedia.org/wiki/Luna_(1965_film)
-
-Aggiungere screenshot
-
-
 #### 20150527 Sound Destruction Unit
 
 Cercare di fare altri video
@@ -43,8 +32,6 @@ fare video
 fare traccia audio
 
 ### POST DA FARE
-
-#### Bit Pattern
 
 #### Bitwise functions
 
