@@ -5,7 +5,7 @@ category: coding
 date: 2026-12-14
 status: final
 author: Max Farnea
-cover: (../imgs/bitpattern.png
+cover: ../imgs/bitpattern.png
 description: "Pattern generativi disegnati con operatori bitwise"
 ---
 
