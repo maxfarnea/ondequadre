@@ -19,6 +19,8 @@ Il fatto curioso, quello che mi ha fatto sperimentare, è che certi pattern non 
 
 ![](../imgs/bitpattern0.png)
 
+A quanto pare non sono l'unico a essere rimasto sorpreso, **lcamtuf** (Michal Zalewski) nel suo articolo [Sierpiński Triangle? In My Bitwise AND?](https://blog.coredump.cx/p/sierpinski-triangle-in-my-bitwise), indaga proprio sul perché gli operatori sui bit producono frattali come il Triangolo di Sierpiński.
+
 Ho scritto i miei esperimenti in [ugBASIC](https://ugbasic.iwashere.eu/), un linguaggio Basic isomorfico che genera build per una lunga lista di retromacchine: C64, MSX, e molte altre. Scrivere la formula una volta e vederla girare su retromacchine reali, con la loro palette e i loro limiti, ha reso doppio il divertimento. 
 
 ![](../imgs/bitpattern1.png)
@@ -26,3 +28,7 @@ Ho scritto i miei esperimenti in [ugBASIC](https://ugbasic.iwashere.eu/), un lin
 ![](../imgs/bitpattern3.png)
 
 Che cosa sia "zero" e che cosa sia "pixel acceso" è a piacere: cambiando la convenzione, cambiano le immagini. E come nelle altre cose che faccio (sequencer generativi, livecoding, circuiti) l'interessante non è il risultato fisso ma lo spazio alla variabilità: poche regole, decine di risultati, e nessuno che tu abbia davvero progettato.
+
+Successivamente ho scoperto anche [FXYT](https://susam.net/fxyt.html) di Susan Pal, un generatore interattivo che funziona con un piccolo linguaggio a stack invece che con una formula da scrivere: si compongono i comandi (i valori delle coordinate X e Y, costanti, operatori bitwise) e il canvas 256x256 si colora in base al risultato, pixel per pixel. La differenza sostanziale rispetto ai miei esperimenti è la terza variabile T: il codice viene valutato 256 volte con il tempo che avanza da 0 a 255, quindi i pattern si muovono.
+
+![](../imgs/fxyt.png)
