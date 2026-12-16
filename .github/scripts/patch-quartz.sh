@@ -18,6 +18,13 @@ sed -i 's|markdownLinkResolution: "absolute"|markdownLinkResolution: "shortest"|
 # niente tooltip di anteprima sui link interni
 sed -i 's|enablePopovers: true|enablePopovers: false|' quartz.config.ts
 
+# --- Search Console ----------------------------------------------------------
+# Meta tag di verifica di Google Search Console, in tutte le pagine
+if ! grep -q 'google-site-verification' quartz/components/Head.tsx; then
+  sed -i 's|<meta name="viewport" content="width=device-width, initial-scale=1.0" />|&\n        <meta name="google-site-verification" content="k__7-gkgGJ93hpHAne9wnXgraRuMBLBiNYAYmKnOqzw" />|' \
+    quartz/components/Head.tsx
+fi
+
 # --- Layout ------------------------------------------------------------------
 # 1. Niente colonna destra (graph, toc, backlinks) in tutti i layout
 perl -0pi -e 's#  right: \[\n.*?\n  \],#  right: [],#gs' quartz.layout.ts
