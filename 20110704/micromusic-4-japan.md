@@ -1,11 +1,11 @@
 ---
-title: COMPILATION MICROMUSIC 4 JAPAN
+title: "COMPILATION: MICROMUSIC 4 JAPAN"
 tags: [compilation, micromusic, chiptune, musica]
 category: music
 date: 2011-07-04
 status: final
 author: Max Farnea
-cover: ../imgs/bend3-sm.jpg
+cover: ../imgs/micromusic4japan.png
 description: "I terremoti sconvolgono le persone anche a migliaia di chilometri di distanza"
 ---
 
