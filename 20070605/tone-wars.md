@@ -1,6 +1,6 @@
 ---
 title: "COMPILATION: Tone Wars Vol 1: 'VL-Tone'"
-tags: [album, musica, elishagray]
+tags: [album, musica, elishagray, compilation]
 category: music
 date: 2007-06-05
 status: final

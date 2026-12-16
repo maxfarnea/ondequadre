@@ -1,11 +1,11 @@
 ---
 title: COMPILATION SOCIAL DISTANCE
-tags: [compilation, musica]
+tags: [compilation, musica, album, maxfarnea]
 category: music
 date: 2021-12-27
 status: final
 author: Max Farnea
-cover: ../imgs/cover.jpg
+cover: ../imgs/cover-social-distance.jpg
 description: "Mi sono accorto che un mio pezzo è stato inserito nel 2020 in una compilation di una netlabel cilena"
 ---
 

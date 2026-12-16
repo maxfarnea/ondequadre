@@ -1,7 +1,7 @@
 ---
 title: CONCERTO VIRTUALE SULLA LUNA
-tags: [video, musica]
-category: music
+tags: [video, musica, maxfarnea]
+category: video
 date: 2015-05-15
 status: final
 author: Max Farnea

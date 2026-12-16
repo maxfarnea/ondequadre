@@ -1,6 +1,6 @@
 ---
 title: "COMPILATION: MICROMUSIC 4 JAPAN"
-tags: [compilation, micromusic, chiptune, musica]
+tags: [compilation, micromusic, chiptune, musica, album, maxfarnea]
 category: music
 date: 2011-07-04
 status: final

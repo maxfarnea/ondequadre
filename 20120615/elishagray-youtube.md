@@ -1,7 +1,7 @@
 ---
 title: "ELISHA GRAY: AVVISTAMENTI SU YOUTUBE"
 tags: [video, musica, elishagray]
-category: music
+category: video
 date: 2012-06-15
 status: final
 author: Max Farnea

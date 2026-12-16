@@ -1,6 +1,6 @@
 ---
 title: "COMPILATION: 8-b.it Compilation (Italian Micromusic Scene)"
-tags: [album, musica, maxfarnea]
+tags: [album, musica, maxfarnea, compilation]
 category: music
 date: 2013-02-25
 status: final

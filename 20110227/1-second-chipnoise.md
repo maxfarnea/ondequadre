@@ -1,6 +1,6 @@
 ---
 title: "COMPILATION: 1 SECOND CHIPNOISE COMP"
-tags: [album, musica, maxfarnea]
+tags: [album, musica, maxfarnea, compilation]
 category: music
 date: 2011-02-27
 status: final

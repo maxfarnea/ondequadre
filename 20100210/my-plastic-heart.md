@@ -1,6 +1,6 @@
 ---
 title: "COMPILATION: MY PLASTIC HEART"
-tags: [album, musica, elishagray, maxfarnea]
+tags: [album, musica, elishagray, maxfarnea, compilation]
 category: music
 date: 2010-02-10
 status: final

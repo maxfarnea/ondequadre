@@ -11,3 +11,4 @@ installation: Installazioni
 live: Live
 music: Musica
 project: Progetti
+video: Video

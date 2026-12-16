@@ -1,6 +1,6 @@
 ---
 title: "COMPILATION: ELECTRONIC ARCHIVE"
-tags: [album, musica, maxfarnea]
+tags: [album, musica, maxfarnea, compilation]
 category: music
 date: 2014-01-28
 status: final

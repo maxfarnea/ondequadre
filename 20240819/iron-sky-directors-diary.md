@@ -1,7 +1,7 @@
 ---
 title: IRON SKY DIRECTOR'S DIARY
-tags: [video, musica]
-category: music
+tags: [video, musica, maxfarnea]
+category: video
 date: 2024-08-19
 status: final
 author: Max Farnea
