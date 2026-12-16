@@ -6,8 +6,7 @@ date: 2014-11-05
 status: final
 author: Max Farnea
 cover: ../imgs/DSCN1803.JPG
-description: "Quando faccio musica con il mio gruppo, Elisha Gray, sono sempre alla ricerca di qualcosa per valorizzare le performance live.
-I theremin sono sempre stati affascinanti per la gestualità"
+description: "Quando faccio musica con il mio gruppo, Elisha Gray, sono sempre alla ricerca di qualcosa per valorizzare le performance live"
 ---
 
 Quando faccio musica con il mio gruppo, Elisha Gray, sono sempre alla ricerca di qualcosa per valorizzare le performance live.

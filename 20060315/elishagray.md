@@ -6,7 +6,7 @@ date: 2006-03-15
 status: final
 author: Max Farnea
 cover: ../imgs/logo_elisha.jpg
-description: "Manifesto"
+description: "Elisha Gray: Manifesto"
 ---
 
 ![](../imgs/logo_elisha.jpg)

@@ -6,7 +6,7 @@ date: 2021-12-27
 status: final
 author: Max Farnea
 cover: ../imgs/cover.jpg
-description: "mi sono accorto che un mio pezzo è stato inserito nel 2020 in una compilation di"
+description: "Mi sono accorto che un mio pezzo è stato inserito nel 2020 in una compilation di una netlabel cilena"
 ---
 
 Guardando il mio profilo

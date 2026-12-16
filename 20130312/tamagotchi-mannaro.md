@@ -6,7 +6,7 @@ date: 2013-03-12
 status: final
 author: Max Farnea
 cover: ../imgs/DSCN3689.JPG
-description: "Con questo post voglio presentare uno dei miei droni meglio riusciti e più sfruttati in un contesto live: il Tamagotchi Mannaro."
+description: "Con questo post voglio presentare uno dei miei droni meglio riusciti e più sfruttati in un contesto live: il Tamagotchi Mannaro"
 ---
 
 Con questo post voglio presentare uno dei miei droni meglio riusciti e più sfruttati in un contesto live: il **Tamagotchi Mannaro**. 

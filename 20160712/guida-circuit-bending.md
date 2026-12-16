@@ -6,7 +6,7 @@ date: 2016-07-12
 status: final
 author: Max Farnea
 cover: ../imgs/DSCN0370.JPG
-description: "Durante il Path Festival 2015 a Verona, ho tenuto un workshop sul circuit bending presso Interzona."
+description: "Durante il Path Festival 2015 a Verona, ho tenuto un workshop sul circuit bending presso Interzona"
 ---
 
 Durante il Path Festival 2015 a Verona, ho tenuto un workshop sul circuit bending presso [Interzona](http://www.izona.it/).

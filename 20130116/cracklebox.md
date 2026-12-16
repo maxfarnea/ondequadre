@@ -6,7 +6,7 @@ date: 2013-01-16
 status: final
 author: Max Farnea
 cover: https://img.youtube.com/vi/EO96lK0Fvx4/hqdefault.jpg
-description: "Con il termine Cracklebox (o Kraakdoos) si intende un tipo particolare di dispositivo audio sperimentale introdotto da Michel Waisvisz a metà degli anni 70. Mic"
+description: "Con il termine Cracklebox (o Kraakdoos) si intende un tipo particolare di dispositivo audio sperimentale introdotto da Michel Waisvisz a metà degli anni 70"
 ---
 
 Con il termine **Cracklebox** (o **Kraakdoos**) si intende un tipo particolare di dispositivo audio sperimentale introdotto da **Michel Waisvisz** a metà degli anni 70. Michel Waisvisz insieme a **Reed Ghazala** può essere considerato a tutti gli effetti il pioniere del circuit bending e infatti la Cracklebox è un chiaro esempio applicativo di questa tecnica.  
