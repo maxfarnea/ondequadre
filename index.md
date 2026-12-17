@@ -1,11 +1,11 @@
 ---
 title: Onde Quadre
-description: "Blog di Max Farnea su musica elettronica, codice creativo, circuit bending e autocostruzione."
+description: "Blog di Max Farnea su musica, codice creativo, circuit bending e fai da te elettronico."
 ---
 
 # Onde Quadre
 
-Blog di Max Farnea su musica elettronica, codice creativo, circuit bending e autocostruzione.
+Blog di Max Farnea su musica, codice creativo, circuit bending e fai da te elettronico.
 
 [Indice per categorie](categorie.md)
 
