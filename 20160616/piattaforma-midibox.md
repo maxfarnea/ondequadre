@@ -1,6 +1,6 @@
 ---
 title: LA PIATTAFORMA MIDIBOX
-tags: [DIY, MIDI, elettronica, coding]
+tags: [DIY, MIDI, elettronica]
 category: exploration
 date: 2016-06-16
 status: final
