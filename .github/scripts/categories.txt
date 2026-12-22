@@ -4,7 +4,7 @@
 #
 # Formato: <slug>: <etichetta>   (righe vuote e # sono commenti)
 
-maxfarnea: About Me
+aboutme: About Me
 exploration: Esplorazione
 coding: Codice Creativo
 gears: Gears
