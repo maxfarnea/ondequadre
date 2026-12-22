@@ -7,6 +7,7 @@
 maxfarnea: About Me
 exploration: Esplorazione
 coding: Codice Creativo
+gears: Gears
 installation: Installazioni
 live: Live
 music: Musica

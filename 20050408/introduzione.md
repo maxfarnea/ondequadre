@@ -1,7 +1,7 @@
 ---
 title: INTRODUZIONE
-tags: [aboutme]
-category: maxfarnea
+tags: [maxfarnea]
+category: aboutme
 date: 2005-04-08
 status: final
 author: Max Farnea

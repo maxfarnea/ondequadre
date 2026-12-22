@@ -1,7 +1,7 @@
 ---
 title: MIDISPEAK, UNA PORTA MIDI PER IL GRILLO PARLANTE
 tags: [microcontrollori, DIY, elettronica, MIDI, chiptune, micromusic, glitch, lofi]
-category: project
+category: gears
 date: 2026-03-21
 status: final
 author: Max Farnea
