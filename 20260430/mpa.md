@@ -1,7 +1,7 @@
 ---
 title: MPA, IL SECONDO KIT HIGHLY LIQUID
 tags: [microcontrollori, DIY, elettronica, MIDI, chiptune, micromusic, C64]
-category: project
+category: gears
 date: 2026-04-30
 status: final
 author: Max Farnea
