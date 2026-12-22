@@ -69,11 +69,7 @@ Implementazione di un approccio microtonale.
 
 [![](https://img.youtube.com/vi/XCt9-f3kTwc/hqdefault.jpg)](https://www.youtube.com/watch?v=XCt9-f3kTwc)
 
-**Scaricate il progetto qui**: [autocarillion_20171119.zip](https://drive.google.com/open?id=1zxxcqw6c4hkAz1sPAUXPeEl9tLGii8Qt)
-
 ![](../imgs/autocarillion.png)
-
-**IMPORTANTE**: la Tone Library non è stata aggiornata per gli IDE Arduino successivi allo 0023. Per risolvere i problemi di compilazione negli ambienti di sviluppo più recenti basta editare il file Tone.cpp e sostituire l'import wiring.h con Arduino.h, come discusso anche nel forum Arduino [qui](http://forum.arduino.cc/index.php?topic=87398.0). Oppure potete scaricare la mia versione già modificata [qui](https://drive.google.com/open?id=0B5R3uOmkGTIrNW4ycFdsT3VzV28)
 
 ### UPDATE 2017-11-20
 
@@ -83,4 +79,7 @@ All'interno del sorgente dell'implementazione MIDI trovate la variabile midiChan
 
 Con questo rilascio anche la versione standard ha subito un piccolo aggiornamento nella definizione delle scale.
 
-**Potete scaricare il nuovo archivio qui:** [autocarillion_20171119.zip](https://drive.google.com/open?id=1zxxcqw6c4hkAz1sPAUXPeEl9tLGii8Qt)
+**IMPORTANTE**: la Tone Library non è stata aggiornata per gli IDE Arduino successivi allo 0023. Per risolvere i problemi di compilazione negli ambienti di sviluppo più recenti basta editare il file Tone.cpp e sostituire l'import wiring.h con Arduino.h, come discusso anche nel forum Arduino [qui](http://forum.arduino.cc/index.php?topic=87398.0). 
+
+
+**DOWNLOAD**: nel [repository del progetto](https://github.com/maxfarnea/autocarillion) potete trovare entrambe le versioni del carillon e anche la libreria Tone Library già patchata per compilare negli IDE Arduino più recenti.
