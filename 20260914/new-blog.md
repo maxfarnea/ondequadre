@@ -11,7 +11,7 @@ description: "Ecco la nuova versione del mio blog."
 
 ![](../imgs/maxfarnea.jpg)
 
-Ecco la nuova versione del mio blog, nel quale ho trasformato in markdown tutti i miei contenuti e pubblicat qui su github con una pipeline basata su Quartz e un bel CSS anni 80 ([questo](https://github.com/saberzero1/quartz-themes/tree/master/themes/80s-neon)).
+Ecco la nuova versione del mio blog, nel quale ho trasformato in markdown tutti i miei contenuti precedenti e da oggi li pubblico qui usando Quartz e un bel CSS anni 80 ([questo](https://github.com/saberzero1/quartz-themes/tree/master/themes/80s-neon)).
 
 Nella mia [introduzione](../20050408/introduzione.md) ho già raccontato che amo sperimentare in vari contesti interconnessi tra loro: musica, elettronica, programmazione e matematica. Qui troverete una galleria delle mie esperienze, in ordine quasi cronologico; dico quasi perché può accadere che riscopro dopo tanto tempo un progetto finito nel dimenticatoio e decido di rispolverarlo e presentarlo.
 
