@@ -1,7 +1,7 @@
 ---
 title: MACCHINA HARMONIOSA, UN SEQUENCER MIDI GENERATIVO CON ARDUINO
 tags: [arduino, DIY, algoritmi, creativecoding, elettronica, MIDI, arduino, microcontrollori, generative]
-category: project
+category: gears
 date: 2017-06-23
 status: final
 author: Max Farnea

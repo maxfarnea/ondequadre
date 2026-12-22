@@ -1,7 +1,7 @@
 ---
 title: MIDIBOX SID, IL CHIP DEL COMMODORE 64 IN UN SYNTH MIDI
 tags: [DIY, MIDI, elettronica, microcontrollori, synth, C64, micromusic]
-category: project
+category: gears
 date: 2025-09-10
 status: final
 author: Max Farnea

@@ -1,7 +1,7 @@
 ---
 title: SOUND DESTRUCTION UNIT
 tags: [suoni, drone, synth, glitch, sperimentazione, circuitbending, DIY, noise, elettronica, cracklebox]
-category: project
+category: gears
 date: 2015-05-27
 status: final
 author: Max Farnea

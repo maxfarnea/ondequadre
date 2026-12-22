@@ -1,7 +1,7 @@
 ---
 title: CRACKLEBOX
 tags: [suoni, sperimentazione, drone, circuitbending, glitch, lofi, DIY, noise, elettronica, cracklebox]
-category: project
+category: gears
 date: 2013-01-16
 status: final
 author: Max Farnea

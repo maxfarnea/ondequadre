@@ -1,7 +1,7 @@
 ---
 title: TAMAGOTCHI MANNARO
 tags: [suoni, drone, sperimentazione, circuitbending, glitch, lofi, DIY, noise, elettronica, cracklebox, apc]
-category: project
+category: gears
 date: 2013-03-12
 status: final
 author: Max Farnea

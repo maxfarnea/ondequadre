@@ -1,7 +1,7 @@
 ---
 title: ATARI PUNK CONSOLE
 tags: [suoni, sperimentazione, drone, lofi, DIY, noise, elettronica, apc]
-category: project
+category: gears
 date: 2013-03-09
 status: final
 author: Max Farnea

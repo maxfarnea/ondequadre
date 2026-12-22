@@ -1,7 +1,7 @@
 ---
 title: HARDISCOFONO
 tags: [suoni, sperimentazione, drone, synth, circuitbending, lofi, DIY, noise, elettronica]
-category: project
+category: gears
 date: 2015-05-16
 status: final
 author: Max Farnea

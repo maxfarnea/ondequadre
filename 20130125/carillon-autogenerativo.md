@@ -1,7 +1,7 @@
 ---
 title: UN CARILLON AUTOGENERATIVO CON ARDUINO
 tags: [arduino, DIY, algoritmi, creativecoding, generative]
-category: project
+category: gears
 date: 2013-01-25
 status: final
 author: Max Farnea

@@ -1,7 +1,7 @@
 ---
 title: I MIEI THEREMIN OTTICI
 tags: [suoni, drone, sperimentazione, micromusic, lofi, DIY, noise]
-category: project
+category: gears
 date: 2014-11-05
 status: final
 author: Max Farnea

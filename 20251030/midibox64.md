@@ -1,7 +1,7 @@
 ---
 title: MIDIBOX 64, UNA CONTROL SURFACE CHE ASPETTA DI DIVENTARE ALTRO
 tags: [DIY, MIDI, elettronica, microcontrollori]
-category: project
+category: gears
 date: 2025-10-30
 status: final
 author: Max Farnea
